@@ -1,0 +1,11 @@
+**/build/
+**/.gradle/
+**/bin/
+**/obj/
+android/local.properties
+.idea/
+releases/
+.DS_Store
+*.user
+*.jks
+*.keystore
