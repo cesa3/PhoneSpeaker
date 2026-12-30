@@ -44,14 +44,14 @@ cd windows
 dotnet publish -c Release -r win-x64 --self-contained true
 ```
 
-Android (JDK 17 or 21, Android SDK 35):
+Android (Kotlin 2.1.10, JDK 17 or 21, Android SDK 35):
 
 ```sh
 cd android
 ./gradlew assembleDebug
 ```
 
-The APK is at `android/app/build/outputs/apk/debug/app-debug.apk`.
+The APK is at `android/app/build/outputs/apk/debug/app-debug.apk`. Android Kotlin sources are in `android/app/src/main/kotlin`, and the Gradle build uses Kotlin DSL. The Java and Kotlin compiler targets are both JVM 17.
 
 ## ภาษาไทย
 
